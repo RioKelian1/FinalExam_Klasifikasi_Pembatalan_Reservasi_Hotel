@@ -1,0 +1,8 @@
+{
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "tensorflow": "2.22.0",
+  "torch": "2.14.1+cpu",
+  "shap": "0.54.1"
+}
